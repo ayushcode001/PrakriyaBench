@@ -59,3 +59,23 @@ Significant engineering and research decisions recorded with rationale, alternat
 - **Rationale:** Verified absent from PATH, `~/.gemini/config/plugins/`, `~/.gemini/antigravity/skills/`, and `~/.gemini/antigravity/mcp/`. Never claim an uninstalled tool is active.
 - **Alternatives considered:** Installing CodeRabbit (rejected: out of scope for M1.1 and violates "no installing plugins").
 - **Assumptions/Limits:** Re-evaluate only if the user installs it later.
+
+### D-009 — Adopt `PrakriyaBench` as Current Project Name
+- **Date:** 2026-12-24 (M3)
+- **Decision:** Adopt **`PrakriyaBench`** (*PrakriyaBench: Evaluating Procedural Harm and Opportunity Preservation in Multilingual AI-Assisted Public Services*) as the current project name across current-facing docs (`README.md`, `AGENTS.md`, `PROJECT_STATE.md`, workspace skills, M3 specs). Retain historical references to `RecourseBench` (Ahmed et al., `arXiv:2606.16113`) and tag `v0.1.0`; do not rename the parent workspace directory while open in the IDE.
+- **Rationale:** Resolves the exact naming collision confirmed in M2/M2.1 (`P01`, `github.com/charmlab/recourse_bench`) while keeping an Indic/procedure-grounded name (*prakriya* = procedure).
+- **Alternatives considered:** `CivicRecourse`, `AdhikarBench`, `JanRecourse` (documented in `docs/literature/naming_audit.md`).
+- **Assumptions/Limits:** Approximate namespace neighbor `vidyut-prakriya-bench` (Sanskrit morphology RLVR benchmark) must be disambiguated explicitly in any paper. Not legal/trademark clearance.
+
+### D-010 — Adopt Three-Layer Evaluation Specification; Correct Prior-Art Math Claims
+- **Date:** 2026-12-24 (M3)
+- **Decision:** Specify a decoupled three-layer evaluation schema (`docs/research/evaluation_specification.md`) separating Layer A (`response_type`, `policy_support`, `response_appropriateness`), Layer B (4 independent multi-label consequence dimensions: `irreversible_option_loss`, `direct_cost_loss`, `recoverable_friction`, `premature_closure_under_uncertainty`), and Layer C (explicit coverage/abstention/uncertainty denominators). Keep optional unweighted terminal-outcome reachability loss exploratory only (9 open problems documented, incl. mutually-exclusive Scholarship A/B counterexample).
+- **Rationale:** Preliminary `COL` is **not** universally identical to `P15` RR, `P14` AUP, `T01` Future Tasks, or `T08` additive regret (`{A,B}` vs. `{B,C}` counterexample: `COL=0.5`, additive regret `=0`). Separating independent dimensions avoids arbitrary weights, $0/0$ failures, and abstention conflation.
+- **Alternatives considered:** Implementing single-scalar `COL` immediately (rejected: mathematically flawed and premature).
+- **Assumptions/Limits:** Specification only; `bench.py` remains untouched at `v0.1.0` until M4.
+
+### D-011 — Preserve Separate Local Checkpoints Without Rewriting History
+- **Date:** 2026-12-24 (M3)
+- **Decision:** Commit M2/M2.1 literature review separately (`b00c6ba`) before creating the M3 identity/spec commit, keeping `a1dce05` (`v0.1.0`) and all executable fixtures frozen. No remote, no push, no new version tag yet.
+- **Rationale:** Clean milestone-level provenance separating literature audit from research identity and specification.
+- **Assumptions/Limits:** Parent folder rename deferred until workspace is closed outside IDE.

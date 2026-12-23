@@ -1,16 +1,21 @@
-# RecourseBench — Project State
+# PrakriyaBench — Project State
 
-*Last updated: 2026-12-24 (M2.1 full-text review & mathematical foundations complete)*
+*Last updated: 2026-12-24 (M3 identity & evaluation specification complete)*
 
 ## Project Overview
-RecourseBench investigates **procedural harm** caused by AI-generated administrative guidance—specifically whether advice preserves citizens' available options, corrective mechanisms, and redress pathways. The initial pilot targets Indian government scholarship systems (**PM-USP CSSS, 2025–26**). Long-term goal: reproducible open-source benchmark, evaluation framework, and research paper.
+*PrakriyaBench: Evaluating Procedural Harm and Opportunity Preservation in Multilingual AI-Assisted Public Services.*
 
-**Provisional name warning:** `RecourseBench` collides with *Ahmed et al. (arXiv:2606.16113)*. Do not rename during M1.1; verify during literature review.
+PrakriyaBench investigates **procedural harm** caused by AI-generated, **citizen-executed** administrative guidance—specifically whether advice preserves citizens' available options, corrective mechanisms, and redress pathways. Initial domain: Indian government scholarship systems (**PM-USP CSSS, 2025–26**). Long-term goal: reproducible open-source benchmark, evaluation framework, and research paper.
+
+**Naming history:** Formerly provisional name `RecourseBench` (tag `v0.1.0`). Renamed to **PrakriyaBench** in M3 (`D-009`) due to exact collision with *RecourseBench* (Ahmed et al., `arXiv:2606.16113`). Parent directory remains named `RecourseBench` while open in the IDE.
 
 ## Current Milestone
-**M2.1 — Full-Text Prior Art Review and Mathematical Foundations Discovery** (complete — verdict: **`PROCEED WITH REVISIONS`**)
+**M3 — Research Identity and Evaluation Specification** (complete — awaiting user review)
 
-*Previous checkpoints:* **M1.1** committed as `a1dce05` (`v0.1.0`) on `main`; **M2** abstract/metadata review completed (`docs/literature/`). Do **not** rename the repository yet (preferred future name under consideration: `PrakriyaBench`; see approximate collision note in `docs/literature/naming_audit.md`).
+*Git history on `main`:*
+- `a1dce05` (tag `v0.1.0`) — M1.1 pilot & infrastructure
+- `b00c6ba` — M2 + M2.1 literature review & theoretical foundations checkpoint
+- *(M3 commit created at end of this phase; no remote, no push, no new version tag)*
 
 ## Completed Tasks
 - Baseline audit of all 8 original project files, global plugins/skills, and MCP cache.
@@ -35,16 +40,21 @@ RecourseBench investigates **procedural harm** caused by AI-generated administra
   - Audited preliminary **COL** formula: proved it is a normalized, reference-baseline, deterministic special case of `P15` (`d_RR`/`d_VD`) + `P14` (AUP ratio) + `T08` (Savage relative regret); documented 17-point critique and recommended non-collapsed evaluation vector.
   - Audited preferred future name `PrakriyaBench`: no exact collision, **approximate collision** with `vidyut-prakriya-bench` (Sanskrit RLVR repo).
   - Added `full_text_review.md`, `theoretical_foundations.md`, `metric_prior_art.md`, `metric_critique.md`, `novelty_delta.md`.
+- **M3 completed** (`docs/research/` + updated identity/corrections, committed after `b00c6ba`):
+  - Adopted **PrakriyaBench** in current-facing docs (`README.md`, `AGENTS.md`, `PROJECT_STATE.md`, workspace skills, `docs/decision_log.md` `D-009`) while preserving historical citations and `v0.1.0`.
+  - Corrected mathematical prior-art claims in `metric_prior_art.md`, `metric_critique.md`, `novelty_delta.md`, and `claims_register.md` (`{A,B}` vs. `{B,C}` counterexample; exact vs. special-case equivalence vs. structural similarity vs. shared normalization vs. conceptual inspiration).
+  - Created `docs/research/problem_statement.md`, `docs/research/evaluation_specification.md` (3-layer schema + exploratory reachability with Scholarship A/B mutual-exclusivity counterexample), `docs/research/pilot_gap_analysis.md` (all 10 families / 21 transitions mapped as AI proposals), and `docs/research/research_design.md`.
 
-## Pending Tasks (Out of Scope for M2.1)
-- Decide final repository/benchmark name (`CivicRecourse`, `AdhikarBench`, `JanRecourse`, or `PrakriyaBench` with explicit disambiguation from `vidyut-prakriya-bench`).
-- Resolve metric/schema design decision (`metric_critique.md` decoupled harm-type vector vs. optional unweighted terminal-outcome reachability ratio — no code changes until approved).
-- Independent human review of `rules.psv` interpretations and EN/HI/Hinglish translations.
-- Local archiving and SHA-256 hashing of the referenced PM-USP CSSS 2025–26 FAQ PDF (check licensing/redistribution terms).
-- Full-text read of remaining secondary neighbors (`P04`, `P05`, `P09`, `P29`, `P30`, `P40`–`P42`, `T16`) before manuscript submission.
-- Designing reserved test scenario families (disjoint from the 10 dev families; consider multi-scheme + Switch/Gating/Fatal-Prerequisite + temporal version-drift cases).
-- Designing and documenting Track B (free-form guidance) rubric (no LLM-as-a-judge).
-- Local open-weight baseline inference with experiment manifests and option-order perturbation checks.
+## Pending Tasks (Out of Scope for M3 — Next Phases)
+- **Implemented vs. proposed boundary:** `bench.py` still executes **`v0.1.0` Track A only**. The M3 three-layer evaluation schema is *specification only* and NOT implemented in code yet.
+- Archive and SHA-256 hash the referenced PM-USP CSSS 2025–26 FAQ PDF (check redistribution terms) and resolve `Q20+32` composite citations.
+- Independent dual-human review of `rules.psv` interpretations, proposed M3 Layer A/B mappings, and EN/HI/Hinglish translations.
+- Resolve the 9 open problems for optional secondary reachability loss (if retained).
+- Full-text read of remaining secondary neighbors (`P04`, `P05`, `P09`, `P29`, `P30`, `P40`–`P42`, `T16`) before manuscript drafting.
+- Implement M3 schema cleanly in a separate module/versioned sidecar (preserving `v0.1.0` baseline fixtures).
+- Design held-out multi-scheme test families (disjoint from the 10 dev families; sample size determined via pilot variance/effect-size analysis).
+- Run local open-weight baseline inference with reproducible manifests, option-order permutations, and English-anchor ablations.
+- Design Track B (free-form guidance) rubric (no LLM-as-a-judge).
 
 ## Current Dataset Size (Development Data Only)
 - **Scenario families:** 10 (`01`–`10` in `scenarios.psv`)
@@ -75,7 +85,7 @@ RecourseBench investigates **procedural harm** caused by AI-generated administra
 4. What deterministic or human-validated protocol best bridges Track A (closed actions) to Track B (free-form guidance) without paid APIs or LLM-as-a-judge?
 
 ## Recommended Next Action
-**M3 — Rename, Schema Decision & Policy Provenance Audit:**
-1. Confirm final repository name (weighing `PrakriyaBench` vs. `CivicRecourse` / `AdhikarBench` / `JanRecourse`) and execute clean rename commit if approved.
-2. Approve the decoupled harm/outcome schema from `docs/literature/metric_critique.md` (separating direct-cost harm, irreversible option closure, recoverable friction, premature closure under uncertainty, and abstention/coverage) before touching `bench.py` or `rules.psv`.
-3. Archive/verify the PM-USP CSSS 2025–26 FAQ PDF locally and complete independent bilingual/policy review of the 10 dev families before scaling to held-out multi-scheme test families or running local open-weight baselines.
+**M4 — Policy Verification, Three-Layer Schema Implementation & Dev-Pilot Hardening:**
+1. Archive/verify PM-USP CSSS 2025–26 official FAQ PDF (checking redistribution rules) and split/verify composite citations (`Q20+32`, p. 8 notes, Q28/Q33/Q34/Q35) with independent bilingual/policy review.
+2. Implement the approved M3 three-layer schema (Layer A/B/C + reproducible run manifest validator) as pure-stdlib Python with TDD while preserving `v0.1.0` Track A fixtures and scoring compatibility.
+3. Add deterministic Track A option-order permutation generator (preparation for M5 local open-weight baselines). Do not expand held-out test claims until dual human annotation completes.

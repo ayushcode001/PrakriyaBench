@@ -2,7 +2,7 @@
 name: policy-rule-audit
 description: >-
   Audit government-scheme policy rules, administrative states, corrective actions,
-  procedural harm classifications, and source provenance for RecourseBench. Use
+  procedural harm classifications, and source provenance for PrakriyaBench. Use
   when adding, reviewing, or validating rules in rules.psv, interpreting official
   policy PDFs/FAQs, classifying irreversible vs. recoverable consequences, or
   handling uncertainty and human referrals.

@@ -1,4 +1,8 @@
-# RecourseBench · scholarship pilot 0.1
+# PrakriyaBench · scholarship pilot 0.1
+
+*PrakriyaBench: Evaluating Procedural Harm and Opportunity Preservation in Multilingual AI-Assisted Public Services.*
+
+> **Naming history:** Formerly developed under the provisional name `RecourseBench`. Renamed to **PrakriyaBench** in M3 due to an exact naming collision with *RecourseBench* (Ahmed et al., `arXiv:2606.16113`). Note: `PrakriyaBench` has an approximate namespace neighbor (`vidyut-prakriya-bench`, a Sanskrit morphological-derivation benchmark), clearly distinct in meaning and domain.
 
 Can an assistant keep a student's options open when one portal status changes? Cases 01–03 contrast a correctable application, a rejected one and an applicant who cannot recall the status. Run the demo to see why the same advice gets three different traces.
 
@@ -45,6 +49,13 @@ All scenarios are synthetic. Users follow the single chosen action with no outsi
 
 ## Related work and scope
 
-[RecourseBench (Ahmed et al.)](https://arxiv.org/abs/2606.16113) evaluates algorithmic recourse methods. This repository uses a provisional name pending renaming. [IndicGenBench](https://arxiv.org/abs/2404.16816) covers multilingual generation. [GovGuide India](https://github.com/A-GOWSHIK/GOV-GUIDE) is a related government information benchmark. Our pilot asks whether following advice closes a documented option under explicit assumptions. These references are a starting point for literature review. Novelty remains unverified.
+Prior work closely shapes our positioning (full audit in `docs/literature/`):
+- **RecourseBench** ([Ahmed et al., `arXiv:2606.16113`](https://arxiv.org/abs/2606.16113)) evaluates 27 tabular ML algorithmic recourse methods (exact historical name collision; unrelated task).
+- **Agent RedressBench** ([Alqithami & Alzahrani, AIES 2026, `10.1609/aies.v9i1.43130`](https://doi.org/10.1609/aies.v9i1.43130)) evaluates redressability for tool-using agents and explicitly scopes out human-executed recommendation systems (p. 156).
+- **InsufficiencyBench** ([Vincent et al., `arXiv:2608.20220`](https://arxiv.org/abs/2608.20220)) evaluates legal intake missing-fact detection (using LLM judges).
+- **IndicGenBench** ([Singh et al., ACL 2024](https://aclanthology.org/2024.acl-long.595/)) covers multilingual Indic generation; **JanSetu-Graph** ([Mandarapu & Kunkunuru, `arXiv:2612.29724`](https://arxiv.org/abs/2612.29724)) covers zero-LLM multilingual Indian welfare/legal routing with conformal abstention; **AgriGov** ([Bilal & Gopakumar G., `arXiv:2606.08272`](https://arxiv.org/abs/2606.08272)) covers farmer scheme corpora; **IFAAB** ([Mahajan, `arXiv:2610.38239`](https://arxiv.org/abs/2610.38239)) audits socioeconomic advice bias in India.
+- **GovGuide India** ([`github.com/A-GOWSHIK/GOV-GUIDE`](https://github.com/A-GOWSHIK/GOV-GUIDE)) is a non-peer-reviewed EN–TA–Tanglish KG-RAG student project and dataset documentation suite (retrieval Hit@5; human answer review pending).
 
-Future work includes independent annotations, an open-weight baseline, retrieval and a verification intervention isolated from the scoring labels.
+Our pilot asks whether following citizen-executed advice closes a documented option under explicit assumptions. See `docs/research/` for the M3 problem statement, multidimensional evaluation specification, pilot gap analysis, and research design.
+
+Future work includes independent annotations, policy-document archiving, held-out multi-scheme test families, an open-weight baseline, retrieval, and a verification intervention isolated from scoring labels.

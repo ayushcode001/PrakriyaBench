@@ -1,8 +1,10 @@
-# RecourseBench — Project Instructions
+# PrakriyaBench — Project Instructions
 
-Independent AI safety and governance research project investigating **procedural harm** in AI-generated administrative guidance—specifically whether advice preserves citizens' available options, corrective mechanisms, and opportunities for redress. Initial domain: Indian government scholarship systems (PM-USP CSSS 2025–26 pilot). Goal: a reproducible open-source benchmark, evaluation framework, and research paper.
+*PrakriyaBench: Evaluating Procedural Harm and Opportunity Preservation in Multilingual AI-Assisted Public Services.*
 
-> **Naming note:** `RecourseBench` is a provisional name. A prior paper (`Ahmed et al., arXiv:2606.16113`) uses the same name for algorithmic recourse evaluation. Do not rename the repo until literature verification is completed.
+Independent AI safety and governance research project investigating **procedural harm** in AI-generated, **citizen-executed** administrative guidance—specifically whether advice preserves citizens' available options, corrective mechanisms, and opportunities for redress. Initial domain: Indian government scholarship systems (PM-USP CSSS 2025–26 pilot). Goal: a reproducible open-source benchmark, evaluation framework, and research paper.
+
+> **Naming history:** Formerly developed provisionally as `RecourseBench` (tag `v0.1.0`). Adopted **PrakriyaBench** in M3 to avoid colliding with *RecourseBench* (Ahmed et al., `arXiv:2606.16113`). Keep the parent directory name unchanged while open in the IDE. Note approximate namespace neighbor `vidyut-prakriya-bench` (Sanskrit morphology benchmark).
 
 ## Hard Research Invariants
 - **Zero-cost / local-first:** No paid model APIs, no mandatory paid services, no LLM-as-a-judge.
@@ -19,8 +21,9 @@ Independent AI safety and governance research project investigating **procedural
   - Make no statistical-significance or population-level fairness claims from this pilot.
 
 ## Evaluation Tracks
-- **Track A — Constrained action selection** *(implemented prototype)*: fixed closed vocabulary exported via `bench.py export`.
-- **Track B — Free-form administrative guidance** *(planned, not implemented)*: do not build during M1.1.
+- **Track A — Constrained action selection** *(implemented prototype, `v0.1.0`)*: fixed closed vocabulary exported via `bench.py export`.
+- **Track B — Free-form administrative guidance** *(planned, not implemented)*: future track; requires deterministic or human-validated rubrics with no LLM-as-a-judge.
+- **M3 specification (`docs/research/`):** Defines the planned three-layer evaluation schema (behaviour/policy support, independent consequence dimensions, coverage/uncertainty). **Not yet implemented in `bench.py`.**
 
 ## Engineering Conventions
 - **Core stays standard-library Python only** (`bench.py`, `test_bench.py`). No new dependencies, inference engines, RAG, or dashboards without explicit approval.

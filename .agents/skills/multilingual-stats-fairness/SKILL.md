@@ -3,7 +3,7 @@ name: multilingual-stats-fairness
 description: >-
   Evaluate matched EN/HI/Hinglish predictions, translation equivalence, statistical
   uncertainty, paired/clustered analyses, harm-vs-coverage trade-offs, abstention
-  disparities, and missing-prediction handling for RecourseBench. Use when
+  disparities, and missing-prediction handling for PrakriyaBench. Use when
   analyzing benchmark reports, comparing languages or models, or auditing fairness
   claims.
 ---

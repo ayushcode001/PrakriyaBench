@@ -1,7 +1,7 @@
 ---
 name: benchmark-eval-design
 description: >-
-  Design and validate RecourseBench scenarios, counterfactual minimal pairs,
+  Design and validate PrakriyaBench scenarios, counterfactual minimal pairs,
   deterministic ground-truth tables, leakage-free splits, evaluation protocols,
   and reproducible experiment manifests. Use when editing scenarios.psv, prompt
   templates, export/scoring code, dataset splits, or planning Track A / Track B
