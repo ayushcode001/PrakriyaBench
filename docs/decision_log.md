@@ -79,3 +79,15 @@ Significant engineering and research decisions recorded with rationale, alternat
 - **Decision:** Commit M2/M2.1 literature review separately (`b00c6ba`) before creating the M3 identity/spec commit, keeping `a1dce05` (`v0.1.0`) and all executable fixtures frozen. No remote, no push, no new version tag yet.
 - **Rationale:** Clean milestone-level provenance separating literature audit from research identity and specification.
 - **Assumptions/Limits:** Parent folder rename deferred until workspace is closed outside IDE.
+
+### D-012 — Implement `prakriyabench` Package Alongside Frozen `bench.py`
+- **Date:** 2026-12-24 (M4)
+- **Decision:** Build the three-layer evaluator as a separate stdlib-only Python package (`prakriyabench/`) with a separate sidecar (`data/pilot_m4_annotations.json`), leaving `bench.py`, `test_bench.py`, `rules.psv`, `scenarios.psv`, `prompts.jsonl`, `example.jsonl`, and `example_report.json` untouched.
+- **Rationale:** Guarantees 100% backward compatibility with `v0.1.0` while avoiding speculative abstractions or external dependencies.
+- **Assumptions/Limits:** Track B free-form evaluation and exploratory reachability loss remain unimplemented.
+
+### D-013 — Enforce `PENDING_HUMAN_REVIEW` Official-Mode Gate & Exploratory Identification Bounds
+- **Date:** 2026-12-24 (M4)
+- **Decision:** Reject unverified (`!= VERIFIED`) annotations in `mode="official"` (allowing them only under explicit `mode="dev"`). Keep conservative `indeterminate`/`unknown` defaults for unmapped actions. Compute per-dimension identification bounds (`P/(P+A+U)`, `(P+U)/(P+A+U)`, `P/(P+A)`) separately from scheduled-population metrics using JSON `null` on zero denominators (`allow_nan=False`).
+- **Rationale:** Prevents accidentally presenting AI-drafted annotations as verified ground truth or hiding unknown/missing observations as harmless.
+- **Assumptions/Limits:** Identification bounds reflect uncertainty over unknown observations, not statistical confidence intervals.

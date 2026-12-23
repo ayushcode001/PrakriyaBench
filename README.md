@@ -17,6 +17,19 @@ From this folder with Python 3.10+ (standard library only), run
 
 On Windows use py in place of python if needed. The demo enumerates authored transitions. The example has five invented predictions and intentionally leaves 25 missing. Neither represents model performance.
 
+## M4 three-layer evaluation engine (`prakriyabench`, stdlib only)
+
+The M4 package implements the three-layer evaluation specification (Layers A, B, and C) alongside the unchanged legacy `v0.1.0` prototype in `bench.py`:
+
+    uv run --no-project python -m prakriyabench --help
+    uv run --no-project python -X utf8 -m prakriyabench demo
+    uv run --no-project python -X utf8 -m prakriyabench evaluate examples/m4_synthetic_predictions.jsonl --mode dev
+    uv run --no-project python -m prakriyabench validate-manifest examples/m4_synthetic_manifest.json --base-dir .
+    uv run --no-project python -X utf8 -m prakriyabench export-prompts --order permuted --seed 42 --include-meta
+    uv run --no-project python -m prakriyabench generate-templates --output-dir docs/annotation
+
+All pilot annotations in `data/pilot_m4_annotations.json` are AI-proposed drafts marked `PENDING_HUMAN_REVIEW`. Official mode (`--mode official`) rejects unverified annotations. All outputs in `examples/m4_synthetic_*` use invented predictions for pipeline verification only and **do not** represent model performance.
+
 ## First experiment
 
 1. Review the rules and translations with another reader. Record disagreements before revising labels.
