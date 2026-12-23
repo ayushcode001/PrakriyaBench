@@ -1,0 +1,48 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & environment variables
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Downloaded model weights & caches
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+models/
+weights/
+.cache/
+
+# Large generated inference artifacts & temporary experiment outputs
+runs/
+outputs/
+artifacts/
+*.tmp
+*.log
