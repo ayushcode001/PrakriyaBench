@@ -1,0 +1,80 @@
+record_id,paper_id,title,decision,reason,stage,dedup_note
+S01,P01,RecourseBench: A Modular Framework for Reproducible Algorithmic Recourse Evaluation,include,Explicit README naming collision target (arXiv:2606.16113); unrelated ML recourse task,detailed_review,Merged Q01/Q02/Q40
+S02,P02,Who Can Undo the Agent? Redressability as a First-Class Safety Property for Tool-Using AI Agents,include,"Direct/closest conceptual competitor (Agent RedressBench, AIES 2026)",detailed_review,Merged Q32/Q33/Q41
+S03,P03,InsufficiencyBench: Evaluating LLM legal advice on underspecified user queries,include,"Direct overlap on procedural prerequisites, missing info, and advice safety",detailed_review,Merged Q06/Q14/Q34
+S04,P04,"Read the Scene, Not the Script: Outcome-Aware Safety for LLMs",include,Key outcome-based safety benchmark (CB-Bench),detailed_review,Merged Q07/Q10
+S05,P05,A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents,include,Key outcome-driven agent harm benchmark (ODCV-Bench),detailed_review,Merged Q07/Q11
+S06,P06,VeriHarm-Bench: Measuring Harmful Success in LLM Coding Agents Verifiably,include,Verifiable non-LLM-judge outcome harm testing,detailed_review,Merged Q07/Q12
+S07,P07,Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM Harm Benchmarks,include,Critical methodological critique of harm benchmark protocols,detailed_review,Merged Q07/Q12/Q28
+S08,P08,HarmMetric Eval: Benchmarking Metrics and Judges for LLM Harmfulness Assessment,include,Benchmarks harm metrics and LLM judges (supports no-LLM-judge concern),detailed_review,Merged Q07/Q13
+S09,P09,"Red-Teaming Procedural Fairness in LLM Group Facilitators: Breaking the Process, Not the Model",include,Explicit procedural harm framework for LLMs,detailed_review,Merged Q06/Q36/Q42
+S10,P10,Bringing Everyone to the Table: An Experimental Study of LLM-Facilitated Group Decision Making,include,Procedural participation vs decision-outcome gap,detailed_review,Q36
+S11,P11,Identifying the Risks of LM Agents with an LM-Emulated Sandbox,include,Foundational ToolEmu simulated-consequence risk evaluation,detailed_review,Q25
+S12,P12,R-Judge: Benchmarking Safety Risk Awareness for LLM Agents,include,Trajectory risk awareness benchmark,detailed_review,Q25
+S13,P13,Agent-SafetyBench: Evaluating the Safety of LLM Agents,include,Broad LLM agent safety and irreversible tool risk,detailed_review,Q24/Q25
+S14,P14,Conservative Agency via Attainable Utility Preservation,include,Foundational formalization of option preservation (AUP),detailed_review,Merged Q24/Q44
+S15,P15,Penalizing side effects using stepwise relative reachability,include,Foundational formalization of reversibility / reachability loss,detailed_review,Q26
+S16,P16,Actionable Recourse in Linear Classification,include,Foundational actionable recourse,detailed_review,Merged Q17/Q45
+S17,P17,Algorithmic Recourse: From Counterfactual Explanations to Interventions,include,Foundational causal recourse distinction,detailed_review,Merged Q17/Q45
+S18,P18,The Philosophical Basis of Algorithmic Recourse,include,Normative grounding of recourse as agency and bureaucratic accountability,detailed_review,Merged Q17/Q45
+S19,P19,Counterfactual Explanations without Opening the Black Box: Automated Decisions and the GDPR,include,Foundational legal/counterfactual explanation work,detailed_review,Q31
+S20,P20,Conceptualising Contestability: Perspectives on Contesting Algorithmic Decisions,include,Foundational contestability framework (CSCW),detailed_review,Merged Q18/Q31
+S21,P21,Human intervention in automated decision-making: Toward the construction of contestable systems,include,Foundational contestability in administrative decisions,detailed_review,Merged Q18/Q31
+S22,P22,Government by Algorithm: Artificial Intelligence in Federal Administrative Agencies,include,Foundational public-administration AI governance report (ACUS),detailed_review,Merged Q18/Q38
+S23,P23,Administrative Burden: Policymaking by Other Means,include,Foundational learning/compliance/psychological cost theory,detailed_review,Merged Q16/Q38
+S24,P24,Sludge: What Stops Us from Getting Things Done and What to Do About It,include,Foundational friction / sludge-audit theory,detailed_review,Merged Q16/Q38
+S25,P25,LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models,include,Foundational rule-application legal benchmark,detailed_review,Merged Q22/Q44
+S26,P26,A Corpus for Statutory Reasoning Assessment (SARA),include,Foundational statutory rule-to-facts benchmark (with Prolog baseline),detailed_review,Merged Q22/Q44
+S27,P27,LexKairos: Benchmarking Legal Temporal Capabilities in LLMs,include,Temporal legal metadata and deadline reasoning,detailed_review,Merged Q23/Q27
+S28,P28,When Do LLMs Apply the Wrong Law? Diagnosing LLM Failures in Temporal Legal Reasoning,include,TALD-Bench recency bias in applicable law,detailed_review,Merged Q23/Q27
+S29,P29,FiscalQA Pro: Temporal Misgrounding in Legal RAG: A Versioned-Corpus Benchmark for French Tax Law,include,Versioned-corpus temporal misgrounding benchmark,detailed_review,Merged Q23/Q27
+S30,P30,Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering,include,Post-cutoff staleness in statutory QA,detailed_review,Merged Q23/Q47/Q57
+S31,P31,LexTime: A Benchmark for Temporal Event Ordering in Legal Texts,include,Legal timeline/event ordering benchmark,detailed_review,Merged Q23/Q44
+S32,P32,IndicGenBench: A Multilingual Benchmark to Evaluate Generation Capabilities of LLMs on Indic Languages,include,Explicit README citation target; Indic multilingual baseline,detailed_review,Q03
+S33,P33,MILU: A Multi-task Indic Language Understanding Benchmark,include,Indic multi-domain benchmark incl. social science/governance,detailed_review,Merged Q08/Q15
+S34,P34,BhashaBench V1: A Comprehensive Benchmark for the Quadrant of Indic Domains,include,"EN-HI domain benchmark (incl. Legal, Finance, Agriculture)",detailed_review,Q37
+S35,P35,IndicParam: Benchmark to evaluate LLMs on low-resource Indic Languages,include,Low-resource Indic + code-mixed MCQ benchmark,detailed_review,Merged Q08/Q37
+S36,P36,Benchmarking Hindi LLMs: A New Suite of Datasets and a Comparative Analysis,include,ChatRAG-Hi Hindi RAG/instruction benchmark suite,detailed_review,Merged Q08/Q29
+S37,P37,AgriGov: A Structured Multilingual Dataset Curation for Indian Government Schemes for Farmers,include,Direct Indian government-scheme multilingual dataset,detailed_review,Merged Q46/Q55
+S38,P38,Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch (JanSetu-Graph),include,Very close Indian welfare/legal routing + split-conformal abstention,detailed_review,Merged Q46/Q56
+S39,P39,The Indian Financial Automated Advice Bias (IFAAB) Dataset,include,Counterfactual audit of LLM financial/scheme advice in India,detailed_review,Merged Q46/Q59
+S40,P40,IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia,include,Direct Indic multilingual safety parity benchmark,detailed_review,Merged Q30/Q35
+S41,P41,SurakshaEval: An Indic Safety Benchmark for Multilingual LLMs,include,Indic safety + over-refusal benchmark,detailed_review,Merged Q30/Q35
+S42,P42,Attributional Safety Failures in Large Language Models under Code-Mixed Perturbations,include,Hinglish/code-mixed safety collapse mechanism,detailed_review,Merged Q30/Q35
+S43,P43,FairI Tales: Evaluation of Fairness in Indian Contexts with a Focus on Bias and Stereotypes,include,India-centric fairness benchmark (INDIC-BIAS),detailed_review,Q61
+S44,P44,Multilingual Jailbreak Challenges in Large Language Models,include,Foundational MultiJail cross-lingual safety disparity,detailed_review,Q19
+S45,P45,Low-Resource Languages Jailbreak GPT-4,include,Foundational low-resource safety alignment gap,detailed_review,Q19
+S46,P46,All Languages Matter: On the Multilingual Safety of LLMs,include,Foundational XSafety 10-language safety benchmark,detailed_review,Q19
+S47,P47,Know Your Limits: A Survey of Abstention in Large Language Models,include,Comprehensive abstention & selective prediction taxonomy,detailed_review,Q20
+S48,P48,Selective Classification for Deep Neural Networks,include,Foundational selective prediction / risk-coverage trade-off,detailed_review,Q26
+S49,P49,NyayaAnumana & INLegalLlama: The Largest Indian Legal Judgment Prediction Dataset,include,Large Indian legal NLP benchmark,detailed_review,Q29
+S50,P50,GovGuide India (A-GOWSHIK/GOV-GUIDE),include_repo_docs,"M2.1: Located & reviewed GitHub repo documentation (non-peer-reviewed student project, EN-TA-Tanglish)",repo_docs_review,Merged Q04/Q09
+S51,,ILDC for CJPE (arXiv:2105.13562),exclude,Judgment prediction only; superseded in scope by P49 (NyayaAnumana),screening,Background Indian legal NLP
+S52,,PARAM-1 BharatGen 2.9B Model (arXiv:2507.13390),exclude,"Model release, not evaluation benchmark",screening,Context for P34/P35
+S53,,YojanaBench (ijrpr.com),exclude,Non-peer-reviewed student/general journal venue; insufficient metadata verified to rely on findings,screening,Noted in literature_review.md as non-archival grey item
+S54,,NitiBench (Thai legal/tax RAG),exclude,Thai jurisdiction; outside Indian scholarship focus (noted in naming audit),screening,Mentioned in naming_audit.md
+S55,,rec-benchmark (PyPI),exclude,Off-topic recommender-system benchmarking package,screening,Naming collision screen only
+S56,,ReCo-Bench (Hugging Face),exclude,Off-topic video-editing benchmark,screening,Naming collision screen only
+S57,,Civic Redress North Dakota / SevaGuard / MARGBench,exclude,Off-topic advocacy site / commercial domain / bioinformatics tool,screening,Naming collision screen only
+S58,,Scheme Check (IConAECC) / Scheme Finder (IJRPR/IJCRT),exclude,Applied engineering prototypes without public safety/procedural-harm evaluation protocol,screening,Noted qualitatively in landscape
+S59,,shrijayan/gov_myscheme (Hugging Face dataset),exclude,"Raw scheme corpus dump, not a benchmark paper (referenced as data context)",screening,Mentioned qualitatively
+S60,,NYC MyCity Chatbot Audit (The Markup / NYC Comptroller),exclude,Investigative journalism & municipal audit (not academic paper); cited qualitatively as motivating case,screening,Mentioned in background
+S61,,Jugalbandi / Bhashini (AI4Bharat/Microsoft),exclude,Deployed open-source chatbot system (not benchmark paper); cited qualitatively as motivating case,screening,Mentioned in background
+S62,T01,Avoiding Side Effects By Considering Future Tasks,include,M2.1 theoretical foundation (AI safety impact measures; future tasks; relative reachability),full_text_review,M2.1 Step 4
+S63,T02,Concrete Problems in AI Safety,include,M2.1 theoretical foundation (AI safety; negative side effects),theoretical_expansion,M2.1 Step 4
+S64,T03,Safe Exploration in Markov Decision Processes,include,M2.1 theoretical foundation (Safe RL; ergodicity; reachability),theoretical_expansion,M2.1 Step 4
+S65,T04,Leave No Trace: Learning to Reset for Safe and Autonomous Reinforcement Learning,include,M2.1 theoretical foundation (Safe RL; reversibility),theoretical_expansion,M2.1 Step 4
+S66,T05,A Comprehensive Survey on Safe Reinforcement Learning,include,M2.1 theoretical foundation (Safe RL survey),theoretical_expansion,M2.1 Step 4
+S67,T06,Safe Reinforcement Learning via Shielding,include,M2.1 theoretical foundation (Safe RL; formal shielding; finite-state systems),theoretical_expansion,M2.1 Step 4
+S68,T07,Principles of Model Checking,include,M2.1 theoretical foundation (Finite-state transition systems; reachability),theoretical_expansion,M2.1 Step 4
+S69,T08,The Theory of Statistical Decision,include,M2.1 theoretical foundation (Decision theory; opportunity loss; minimax regret),theoretical_expansion,M2.1 Step 4
+S70,T09,Regret in Decision Making under Uncertainty,include,M2.1 theoretical foundation (Counterfactual regret; decision theory),theoretical_expansion,M2.1 Step 4
+S71,T10,Regret Theory: An Alternative Theory of Rational Choice Under Uncertainty,include,M2.1 theoretical foundation (Counterfactual regret; decision theory),theoretical_expansion,M2.1 Step 4
+S72,T11,Regret Minimization in Games with Incomplete Information,include,M2.1 theoretical foundation (Counterfactual regret (CFR); sequential games),theoretical_expansion,M2.1 Step 4
+S73,T12,"Environmental Preservation, Uncertainty, and Irreversibility",include,M2.1 theoretical foundation (Option value under uncertainty; irreversibility),theoretical_expansion,M2.1 Step 4
+S74,T13,Option Values in the Economics of Irreplaceable Assets,include,M2.1 theoretical foundation (Option value; quasi-option value; irreversibility),theoretical_expansion,M2.1 Step 4
+S75,T14,Investment under Uncertainty,include,M2.1 theoretical foundation (Option value; timing/deadlines; irreversibility),theoretical_expansion,M2.1 Step 4
+S76,T15,Information Value Theory,include,M2.1 theoretical foundation (Value of information (VoI / EVPI)),theoretical_expansion,M2.1 Step 4
+S77,T16,Rational Clarification by Assistive Agents via Value-of-Information Reasoning (REVOIR),include,M2.1 theoretical foundation (Value of information; active clarification in LLMs),theoretical_expansion,M2.1 Step 4
+S78,T17,"Beneficent Intelligence: A Capability Approach to Modeling Benefit, Assistance, and Associated Moral Failures through AI Systems",include,M2.1 theoretical foundation (Capability approach in welfare economics & AI ethics),theoretical_expansion,M2.1 Step 4
+S79,T18,Policy Learning with Observational Data,include,M2.1 theoretical foundation (Counterfactual evaluation of human decisions),theoretical_expansion,M2.1 Step 4
